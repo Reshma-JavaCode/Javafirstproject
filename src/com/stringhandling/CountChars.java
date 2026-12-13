@@ -20,6 +20,7 @@ public class CountChars {
 		
 		// \\s+: One or more white spaces.
 		String[] s2=s1.trim().split("\\s+");
+		
 		for(String i:s2)
 		{
 			wordCount++;
@@ -28,11 +29,12 @@ public class CountChars {
 		
 		for(int i=0;i<s1.length();i++)
 		{
-			
 			char c= s1.charAt(i);
+			
 			if(c>='a'&& c<='z')
 			{
 				charCount++;
+				
 				if(c=='a'||c=='e'||c=='i'||c=='o'||c=='u')
 				{
 					vCount++;

@@ -32,6 +32,7 @@ public class BinarySearch {
                 high = mid - 1;
             }
         }
+        
 
         System.out.println("Element not found");
     }

@@ -4,7 +4,7 @@ public class LeaserEle {
 
 	public static void main(String[] args) {
 
-		int a[] = { 12, 1, 7, 5, 6, 2 };
+		int a[] = { 12, 1, 7, 5, 8, 2 };
 		
 		 int leader=a[a.length-1];
 		

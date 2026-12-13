@@ -1,5 +1,7 @@
 package com.stringhandling;
 
+import java.util.HashMap;
+import java.util.Map.Entry;
 import java.util.Scanner;
 
 public class MaximumOccurences {
@@ -40,6 +42,40 @@ public class MaximumOccurences {
 			if(maxChar==s.charAt(i))
 				System.out.print(i+" ");
 		}
+		
+		System.out.println("OR");
+		
+		HashMap<Character,Integer> map=new HashMap<>();
+		
+		for(int i=0;i<s.length();i++)
+		{
+			char ch= s.charAt(i);
+			
+			if(map.get(ch)==null)
+			{
+				map.put(ch, 1);
+			}
+			else
+			{
+				map.put(ch, map.get(ch)+1);
+			}
+		}
+		System.out.println(map);
+		
+		int mx=-1;char maxc=' ';
+		
+		
+		for(Entry<Character,Integer> es:map.entrySet())
+		{
+			//System.out.println(es.getKey()+" "+es.getValue());
+			if(es.getValue()>mx)
+			{
+				maxc=es.getKey();
+				mx=es.getValue();
+			}
+			
+		}
+		System.out.println(maxc+" "+mx);
 		
 		sc.close();
 		

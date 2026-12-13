@@ -16,6 +16,7 @@ public class DisplayDuplicateChars {
 		for(int i=0;i<s1.length();i++)
 		{
 			char ch= s1.charAt(i);
+			
 			if( s1.indexOf(ch)!= s1.lastIndexOf(ch) && s2.indexOf(ch)==-1)
 			{
 				System.out.println(ch);//a

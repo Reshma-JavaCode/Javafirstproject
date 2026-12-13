@@ -16,13 +16,14 @@ public class SlidindWind2 {
 				
 				for(int i=1;i<=days;i++)
 				{
-					windowSum += users[i];//8
+					windowSum += users[i];//12
 				}
+				System.out.println(windowSum);
 				
 				for(int i=0;i<users.length;i++)
 				{
-					res[i]=windowSum;//8 
-					//[8, 5, 9, 12]
+					res[i]=windowSum;//12
+					//[12, 5, 9, 12]
 					windowSum= windowSum- users[(i+1)%users.length]+ users[(i+days+1)%users.length];
 					//8-7+4=5
 					

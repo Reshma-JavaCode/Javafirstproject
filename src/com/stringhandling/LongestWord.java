@@ -57,7 +57,7 @@ public class LongestWord {
 		  final int y = 20;         
 		  String s1 = "Java" + x + y;            
 		  String s2 = "Java1020";            
-		  System.out.println(s1 == s2); 
+		  System.out.println(s1 == s2); //true
 		  
 		  /* StringBuilder sb = new StringBuilder(10,20);   //CE
 		   System.out.println(sb); */

@@ -28,7 +28,7 @@ public class LeaderEle {
 
 			}
 			
-				if (count == (a.length - 1) - i) {
+				if (count == (a.length - 1) - i) {//12 ki 5-1-0=4
 				System.out.print(a[i] + " ");
 			}
 

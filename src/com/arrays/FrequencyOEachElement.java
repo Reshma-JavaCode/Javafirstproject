@@ -1,5 +1,8 @@
 package com.arrays;
 
+import java.util.HashMap;
+import java.util.Map.Entry;
+
 public class FrequencyOEachElement {
 
 	public static void main(String[] args) {
@@ -34,6 +37,37 @@ public class FrequencyOEachElement {
 			}
 			System.out.println(a[i] + " = " + (count + 1));
 		}
+		
+		
+		//MAx Occurence
+				HashMap<Integer,Integer> m=new HashMap<>();
+				for(int i=0;i<a.length;i++)
+				{
+					if(!m.containsKey(a[i]))
+					{
+						m.put(a[i], 1);
+					}
+					else
+					{
+						m.put(a[i], m.get(a[i])+1);
+					}
+						
+				}
+				System.out.println(m);//{20=2, 10=2, 30=1}
+				
+				int maxVal=-1,max=-1;
+				for(Entry<Integer,Integer> es:m.entrySet())
+				{
+					//System.out.println(es);
+					if(max<es.getValue())//2
+					{
+						max=es.getKey();//2
+						maxVal=es.getValue();
+					}
+				}
+				
+				System.out.println(max+" Occured "+maxVal+" times");
+				
 	}
 
 }

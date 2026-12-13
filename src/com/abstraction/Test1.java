@@ -1,0 +1,10 @@
+package com.abstraction;
+
+public class Test1 {
+	
+	public void main(String[] args)
+	{
+		System.out.println("Hello java-25");
+	}
+
+}
